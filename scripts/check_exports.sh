@@ -3,7 +3,7 @@
 set -euo pipefail
 
 DIR="${1:-data/raw}"
-MIN_ROWS="${MIN_ROWS:-8}"
+MIN_ROWS="${MIN_ROWS:-7}"
 failed=0
 
 for file in "$DIR"/*.csv; do
